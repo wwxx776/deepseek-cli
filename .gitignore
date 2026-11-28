@@ -1,0 +1,8 @@
+# 密钥与本地文件不要提交
+.deepseek_key
+*.key
+.env
+node_modules/
+__pycache__/
+*.log
+.DS_Store
