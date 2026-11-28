@@ -1,0 +1,12 @@
+{
+  "name": "deepseek-cli",
+  "version": "1.0.0",
+  "description": "一行命令问 AI —— DeepSeek API 的零依赖命令行封装",
+  "bin": { "deepseek": "./ai.js", "ai": "./ai.sh" },
+  "main": "ai.js",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node ai.js -j \"ping\"" },
+  "keywords": ["deepseek", "cli", "ai", "llm", "openai-compatible"],
+  "license": "MIT"
+}
